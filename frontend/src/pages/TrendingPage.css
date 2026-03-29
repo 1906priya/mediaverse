@@ -1,0 +1,25 @@
+.trending-page { animation: fadeIn 0.4s ease; }
+.trending-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(108,99,255,0.15), rgba(255,107,157,0.1));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.trending-icon { font-size: 48px; }
+.trending-header h1 { font-family: 'Sora', sans-serif; font-size: 1.8rem; font-weight: 800; }
+.trending-header p { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+.trending-list { display: flex; flex-direction: column; gap: 16px; }
+.trending-item { display: flex; align-items: center; gap: 16px; }
+.trending-rank {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent);
+  min-width: 36px;
+  text-align: center;
+}
+.trending-item .video-card { flex: 1; }

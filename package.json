@@ -1,0 +1,33 @@
+{
+  "name": "mediaverse",
+  "version": "1.0.0",
+  "description": "MediaVerse - YouTube Clone MERN Stack",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm start --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "start": "npm run dev:backend & npm run dev:frontend"
+  },
+  "keywords": [
+    "mern",
+    "youtube-clone",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "MediaVerse",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemon": "^3.1.14",
+    "pg": "^8.20.0",
+    "uuid": "^13.0.0"
+  }
+}
